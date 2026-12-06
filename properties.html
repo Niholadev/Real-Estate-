@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse premium properties for sale and rent across Nigeria. Filter by location, price, type and more.">
+  <title>Properties | LagosRealty</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles/luxury.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/refined.css">
+</head>
+<body>
+
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Navbar -->
+  <header class="lux-nav" id="navbar">
+    <div class="lux-nav__inner">
+      <a href="index.html" class="lux-logo">
+        <span class="lux-logo__mark">◆</span>
+        <span class="lux-logo__text">Lagos<strong>Realty</strong></span>
+      </a>
+      <nav class="lux-nav__links" aria-label="Main navigation">
+        <a href="index.html" class="lux-nav__link">Home</a>
+        <a href="properties.html" class="lux-nav__link active">Properties</a>
+        <a href="about.html" class="lux-nav__link">About</a>
+        <a href="contact.html" class="lux-nav__link">Contact</a>
+      </nav>
+      <div class="lux-nav__right">
+        <a href="tel:+2348022458511" class="lux-nav__phone">
+          <i class="fas fa-phone-alt"></i>
+          <span>+234 802 245 8511</span>
+        </a>
+        <a href="contact.html" class="lux-btn lux-btn--sm">List Property</a>
+        <button class="lux-hamburger" id="navToggle" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="lux-drawer" id="navMobile">
+      <div class="lux-drawer__inner">
+        <a href="index.html">Home</a>
+        <a href="properties.html" class="active">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <div class="lux-drawer__cta">
+          <a href="tel:+2348022458511" class="lux-btn lux-btn--outline">Call Us</a>
+          <a href="contact.html" class="lux-btn">List Property</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero page-hero--properties">
+    <div class="container properties-hero">
+      <div class="properties-hero__copy">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep">›</span>
+          <span class="current">Properties</span>
+        </div>
+        <span class="properties-hero-eyebrow">A curated collection of Nigerian real estate</span>
+        <h1>Find your place in Nigeria.</h1>
+        <p>Discover carefully selected homes, apartments, and investment properties across Lagos, Abuja, and Port Harcourt.</p>
+        <div class="properties-hero__note">
+          <span class="properties-hero__mark">◆</span>
+          <span>Local knowledge. Considered choices.</span>
+        </div>
+      </div>
+      <figure class="properties-hero__media">
+        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=85" alt="Warm, modern home interior with carefully considered finishes" fetchpriority="high">
+        <figcaption><span>Homes for living and investing</span><strong>Lagos · Abuja · Port Harcourt</strong></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Properties Section -->
+  <section class="section properties-results">
+    <div class="container">
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <div class="filter-fields">
+          <div class="filter-field">
+            <label>Search</label>
+            <input type="text" id="searchInput" placeholder="Location, title…">
+          </div>
+          <div class="filter-field">
+            <label>Transaction</label>
+            <select id="typeFilter">
+              <option value="all">All Types</option>
+              <option value="sale">For Sale</option>
+              <option value="rent">For Rent</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label>Category</label>
+            <select id="categoryFilter">
+              <option value="all">All Categories</option>
+              <option value="house">House / Duplex</option>
+              <option value="apartment">Apartment / Flat</option>
+              <option value="land">Land</option>
+              <option value="commercial">Commercial</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label>Location</label>
+            <select id="locationFilter">
+              <option value="all">All Locations</option>
+              <option value="Lekki">Lekki</option>
+              <option value="Ikoyi">Ikoyi</option>
+              <option value="Victoria Island">Victoria Island</option>
+              <option value="Banana Island">Banana Island</option>
+              <option value="Eko Atlantic">Eko Atlantic</option>
+              <option value="Ikeja">Ikeja</option>
+              <option value="Ajah">Ajah</option>
+              <option value="Abuja">Abuja</option>
+              <option value="Port Harcourt">Port Harcourt</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label>Min Bedrooms</label>
+            <select id="bedroomsFilter">
+              <option value="any">Any</option>
+              <option value="1">1+</option>
+              <option value="2">2+</option>
+              <option value="3">3+</option>
+              <option value="4">4+</option>
+              <option value="5">5+</option>
+            </select>
+          </div>
+          <div class="filter-actions">
+            <button class="btn btn-green" id="filterBtn"><i class="fas fa-search"></i> Search</button>
+            <button class="btn btn-outline-dark" id="resetBtn"><i class="fas fa-undo"></i> Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results Meta -->
+      <div class="results-meta">
+        <div class="results-count" id="resultsCount">
+          Showing <span>0</span> properties
+        </div>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <select class="sort-select" id="sortSelect">
+            <option value="featured">Sort: Featured First</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="newest">Newest First</option>
+            <option value="bedrooms">Most Bedrooms</option>
+          </select>
+          <div class="view-toggle">
+            <button class="view-toggle-btn active" data-view="grid" title="Grid view">
+              <i class="fas fa-th"></i>
+            </button>
+            <button class="view-toggle-btn" data-view="list" title="List view">
+              <i class="fas fa-list"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Properties Grid -->
+      <div class="grid grid-3" id="propertiesGrid">
+        <!-- Populated by properties.js -->
+        <div style="grid-column:1/-1; text-align:center; padding:60px 0; color: var(--text-light);">
+          <i class="fas fa-spinner fa-spin" style="font-size:2rem; margin-bottom:16px; display:block;"></i>
+          <p>Loading properties…</p>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination" id="pagination"></div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section section-sm">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>Can't Find What You're Looking For?</h2>
+          <p>Tell us your requirements and our agents will personally match you with the perfect property.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary btn-lg"><i class="fas fa-envelope"></i> Send a Request</a>
+          <a href="tel:+2348022458511" class="btn btn-outline btn-lg"><i class="fas fa-phone-alt"></i> Call Us Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="lux-logo" style="margin-bottom:20px; display:inline-flex;">
+              <span class="lux-logo__mark">◆</span>
+              <span class="lux-logo__text">Lagos<strong>Realty</strong></span>
+            </a>
+            <p>Nigeria's foremost real estate company, connecting Nigerians with premium properties across Lagos, Abuja, Port Harcourt and beyond since 2009.</p>
+            <div class="footer-social">
+              <a href="#" class="footer-social-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="footer-social-btn"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="footer-social-btn"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="footer-social-btn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Property Types</h4>
+            <ul class="footer-links">
+              <li><a href="properties.html">Duplexes & Villas</a></li>
+              <li><a href="properties.html">Apartments & Flats</a></li>
+              <li><a href="properties.html">Commercial Spaces</a></li>
+              <li><a href="properties.html">Land & Plots</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <div class="footer-contact-items">
+              <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>14 Admiralty Way, Lekki Phase 1, Lagos</span></div>
+              <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><a href="tel:+2348022458511">+234 802 245 8511</a></div>
+              <div class="footer-contact-item"><i class="fas fa-envelope"></i><a href="mailto:enniewealth209@gmail.com">enniewealth209@gmail.com</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-inner">
+          <p>&copy; 2026 <span>LagosRealty</span>. All rights reserved.</p>
+          <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/2348022458511" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  <button class="scroll-top" id="scrollTop"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="js/main.js"></script>
+  <script src="js/properties.js"></script>
+</body>
+</html>

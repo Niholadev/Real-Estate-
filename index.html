@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="LagosRealty — Where Nigeria's most discerning buyers discover exceptional properties. Luxury estates across Lagos, Abuja, and Port Harcourt.">
+  <title>LagosRealty — Exceptional Properties Across Nigeria</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/luxury.css">
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════
+       CURSOR
+  ═══════════════════════════════════════ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <header class="lux-nav" id="luxNav">
+    <div class="lux-nav__inner">
+      <!-- Logo -->
+      <a href="index.html" class="lux-logo">
+        <span class="lux-logo__mark">◆</span>
+        <span class="lux-logo__text">Lagos<strong>Realty</strong></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="lux-nav__links">
+        <a href="index.html" class="lux-nav__link active">Home</a>
+        <a href="properties.html" class="lux-nav__link">Properties</a>
+        <a href="about.html" class="lux-nav__link">About</a>
+        <a href="contact.html" class="lux-nav__link">Contact</a>
+      </nav>
+
+      <div class="lux-nav__right">
+        <a href="tel:+2348022458511" class="lux-nav__phone">
+          <i class="fas fa-phone-alt"></i>
+          <span>+234 802 245 8511</span>
+        </a>
+        <a href="contact.html" class="lux-btn lux-btn--sm">List Property</a>
+        <button class="lux-hamburger" id="luxHamburger" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="lux-drawer" id="luxDrawer">
+      <div class="lux-drawer__inner">
+        <a href="index.html" class="active">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <div class="lux-drawer__cta">
+          <a href="tel:+2348022458511" class="lux-btn lux-btn--outline">Call Us</a>
+          <a href="contact.html" class="lux-btn">List Property</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════
+       HERO — CINEMATIC FULLSCREEN
+  ═══════════════════════════════════════ -->
+  <section class="hero-cinema">
+    <!-- Background image -->
+    <div class="hero-cinema__bg">
+      <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1800&q=85" alt="Luxury Nigerian Property"
+        class="hero-cinema__img" id="heroBg">
+      <div class="hero-cinema__overlay"></div>
+    </div>
+
+    <!-- Left vertical strip -->
+    <div class="hero-cinema__strip">
+      <span class="hero-cinema__strip-text">Luxury · Lifestyle · Legacy</span>
+      <div class="hero-cinema__strip-line"></div>
+      <div class="hero-cinema__social">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/2348022458511" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Main hero content -->
+    <div class="hero-cinema__content">
+      <div class="hero-cinema__eyebrow">
+        <span class="hero-cinema__dot"></span>
+        A considered collection · Nigeria
+      </div>
+
+      <h1 class="hero-cinema__title">
+        A home for<br>
+        the life you<br>
+        <em>imagine.</em>
+      </h1>
+
+      <p class="hero-cinema__sub">
+        Distinctive homes across Lagos, Abuja and Port Harcourt, chosen for their architecture, setting and the life they make possible.
+      </p>
+
+      <div class="hero-cinema__actions">
+        <a href="properties.html" class="lux-btn lux-btn--gold lux-btn--lg">
+          Explore Properties
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </a>
+        <a href="about.html" class="hero-cinema__play" aria-label="Explore our story">
+          <span class="hero-cinema__play-ring"></span>
+          <i class="fas fa-arrow-right"></i>
+          <span>Our Story</span>
+        </a>
+      </div>
+    </div>
+
+    <a class="hero-spotlight" href="property-detail.html?id=1"
+      aria-label="View the five-bedroom duplex in Lekki Phase 1, listed at 85 million naira">
+      <div class="hero-spotlight__image">
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&q=85"
+          alt="Contemporary five-bedroom residence in Lekki Phase 1">
+        <span>Featured residence</span>
+      </div>
+      <div class="hero-spotlight__body">
+        <span class="hero-spotlight__location">Lekki Phase 1 · Lagos</span>
+        <h2>Room to live beautifully.</h2>
+        <div class="hero-spotlight__details">
+          <span>5 bedrooms</span>
+          <span>4 bathrooms</span>
+          <span>450 m²</span>
+        </div>
+        <div class="hero-spotlight__footer">
+          <strong>₦85,000,000</strong>
+          <span>View property <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </div>
+      </div>
+    </a>
+
+    <nav class="hero-cinema__markets" aria-label="Explore properties by city">
+      <span class="hero-cinema__markets-label">Explore by location</span>
+      <a href="properties.html?q=Lagos">Lagos</a>
+      <a href="properties.html?q=Abuja">Abuja</a>
+      <a href="properties.html?q=Port%20Harcourt">Port Harcourt</a>
+    </nav>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SEARCH BAR (FLOATING)
+  ═══════════════════════════════════════ -->
+  <section class="search-float">
+    <div class="search-float__inner">
+      <div class="search-float__tabs">
+        <button class="sf-tab active" data-type="buy">Buy</button>
+        <button class="sf-tab" data-type="rent">Rent</button>
+        <button class="sf-tab" data-type="land">Land</button>
+      </div>
+      <div class="search-float__fields">
+        <div class="sf-field">
+          <i class="fas fa-map-marker-alt"></i>
+          <input type="text" id="propertySearchLocation" placeholder="City, estate, or address…" aria-label="City, estate, or address">
+        </div>
+        <div class="sf-sep"></div>
+        <div class="sf-field">
+          <i class="fas fa-home"></i>
+          <select id="propertySearchCategory" aria-label="Property type">
+            <option value="">Property Type</option>
+            <option value="apartment">Apartment / Flat</option>
+            <option value="house">Duplex</option>
+            <option value="house">Detached House</option>
+            <option value="house">Semi-Detached</option>
+            <option value="house">Terrace</option>
+            <option value="land">Land</option>
+            <option value="commercial">Commercial</option>
+          </select>
+        </div>
+        <div class="sf-sep"></div>
+        <div class="sf-field">
+          <i class="fas fa-naira-sign"></i>
+          <select id="propertySearchBudget" aria-label="Budget range">
+            <option value="">Budget Range</option>
+            <option value="0-30000000">Below ₦30M</option>
+            <option value="30000000-80000000">₦30M – ₦80M</option>
+            <option value="80000000-200000000">₦80M – ₦200M</option>
+            <option value="200000000-500000000">₦200M – ₦500M</option>
+            <option value="500000000-">Above ₦500M</option>
+          </select>
+        </div>
+        <a href="properties.html" id="propertySearchSubmit" class="lux-btn lux-btn--gold">
+          <i class="fas fa-search"></i> Search
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       FEATURED PROPERTIES — EDITORIAL GRID
+  ═══════════════════════════════════════ -->
+  <section class="sec-featured">
+    <div class="sec-featured__header">
+      <div class="sec-featured__header-left">
+        <span class="lux-label">Handpicked Listings</span>
+        <h2 class="lux-h2">Featured<br><em>Properties</em></h2>
+      </div>
+      <div class="sec-featured__header-right">
+        <p>A curation of Nigeria's finest residential and investment properties, chosen for their quality, location, and
+          returns.</p>
+        <a href="properties.html" class="lux-link">View all listings <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- Editorial asymmetric grid -->
+    <div class="feat-grid">
+
+      <!-- HERO CARD — Large -->
+      <div class="feat-card feat-card--hero reveal-fade">
+        <div class="feat-card__img">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80" alt="Lekki Duplex">
+          <div class="feat-card__overlay"></div>
+        </div>
+        <div class="feat-card__badge">For Sale</div>
+        <button class="feat-card__wish" data-id="1"><i class="far fa-heart"></i></button>
+        <div class="feat-card__body">
+          <div class="feat-card__price">₦85,000,000</div>
+          <h3 class="feat-card__title"><a href="property-detail.html?id=1">5 Bedroom Duplex in Lekki Phase 1</a></h3>
+          <div class="feat-card__loc"><i class="fas fa-map-marker-alt"></i> Lekki Phase 1, Lagos</div>
+          <div class="feat-card__specs">
+            <span><i class="fas fa-bed"></i> 5 Beds</span>
+            <span><i class="fas fa-bath"></i> 4 Baths</span>
+            <span><i class="fas fa-ruler-combined"></i> 450m²</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary stack -->
+      <div class="feat-stack">
+        <div class="feat-card feat-card--half reveal-fade" style="animation-delay:.1s">
+          <div class="feat-card__img">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80" alt="Ikoyi Apartment">
+            <div class="feat-card__overlay"></div>
+          </div>
+          <div class="feat-card__badge feat-card__badge--rent">For Rent</div>
+          <button class="feat-card__wish" data-id="2"><i class="far fa-heart"></i></button>
+          <div class="feat-card__body">
+            <div class="feat-card__price">₦2.5M<small>/yr</small></div>
+            <h3 class="feat-card__title"><a href="property-detail.html?id=2">3 Bed Apartment, Ikoyi</a></h3>
+            <div class="feat-card__loc"><i class="fas fa-map-marker-alt"></i> Ikoyi, Lagos</div>
+            <div class="feat-card__specs">
+              <span><i class="fas fa-bed"></i> 3</span>
+              <span><i class="fas fa-bath"></i> 2</span>
+              <span><i class="fas fa-ruler-combined"></i> 180m²</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="feat-card feat-card--half reveal-fade" style="animation-delay:.2s">
+          <div class="feat-card__img">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Parkview Mansion">
+            <div class="feat-card__overlay"></div>
+          </div>
+          <div class="feat-card__badge">For Sale</div>
+          <button class="feat-card__wish" data-id="5"><i class="far fa-heart"></i></button>
+          <div class="feat-card__body">
+            <div class="feat-card__price">₦350M</div>
+            <h3 class="feat-card__title"><a href="property-detail.html?id=5">6 Bed Mansion, Parkview</a></h3>
+            <div class="feat-card__loc"><i class="fas fa-map-marker-alt"></i> Parkview Estate, Ikoyi</div>
+            <div class="feat-card__specs">
+              <span><i class="fas fa-bed"></i> 6</span>
+              <span><i class="fas fa-bath"></i> 7</span>
+              <span><i class="fas fa-ruler-combined"></i> 650m²</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom row wide card -->
+      <div class="feat-card feat-card--wide reveal-fade" style="animation-delay:.15s">
+        <div class="feat-card__img">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1400&q=80" alt="Eko Atlantic Penthouse">
+          <div class="feat-card__overlay"></div>
+        </div>
+        <div class="feat-card__badge feat-card__badge--rent">For Rent</div>
+        <button class="feat-card__wish" data-id="9"><i class="far fa-heart"></i></button>
+        <div class="feat-card__body">
+          <div class="feat-card__price">₦7.5M<small>/yr</small></div>
+          <h3 class="feat-card__title"><a href="property-detail.html?id=9">Penthouse, Eko Atlantic City</a></h3>
+          <div class="feat-card__loc"><i class="fas fa-map-marker-alt"></i> Eko Atlantic, Lagos</div>
+          <div class="feat-card__specs">
+            <span><i class="fas fa-bed"></i> 4 Beds</span>
+            <span><i class="fas fa-bath"></i> 4 Baths</span>
+            <span><i class="fas fa-ruler-combined"></i> 320m²</span>
+            <span><i class="fas fa-layer-group"></i> Penthouse</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feat-card feat-card--wide-b reveal-fade" style="animation-delay:.25s">
+        <div class="feat-card__img">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1000&q=80"
+            alt="Victoria Island Terrace">
+          <div class="feat-card__overlay"></div>
+        </div>
+        <div class="feat-card__badge">For Sale</div>
+        <button class="feat-card__wish" data-id="3"><i class="far fa-heart"></i></button>
+        <div class="feat-card__body">
+          <div class="feat-card__price">₦120M</div>
+          <h3 class="feat-card__title"><a href="property-detail.html?id=3">4 Bed Terrace, Victoria Island</a></h3>
+          <div class="feat-card__loc"><i class="fas fa-map-marker-alt"></i> Victoria Island, Lagos</div>
+          <div class="feat-card__specs">
+            <span><i class="fas fa-bed"></i> 4 Beds</span>
+            <span><i class="fas fa-bath"></i> 5 Baths</span>
+            <span><i class="fas fa-ruler-combined"></i> 320m²</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.feat-grid -->
+
+    <div class="sec-featured__footer">
+      <a href="properties.html" class="lux-btn lux-btn--outline-dark">
+        Browse All Properties
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </a>
+      <span class="sec-featured__count">A considered collection across Nigeria</span>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       MARQUEE STRIP
+  ═══════════════════════════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Lekki Phase 1</span><span class="marquee-dot">◆</span>
+      <span>Victoria Island</span><span class="marquee-dot">◆</span>
+      <span>Ikoyi</span><span class="marquee-dot">◆</span>
+      <span>Banana Island</span><span class="marquee-dot">◆</span>
+      <span>Eko Atlantic</span><span class="marquee-dot">◆</span>
+      <span>Maitama, Abuja</span><span class="marquee-dot">◆</span>
+      <span>Asokoro</span><span class="marquee-dot">◆</span>
+      <span>GRA Port Harcourt</span><span class="marquee-dot">◆</span>
+      <span>Ikeja GRA</span><span class="marquee-dot">◆</span>
+      <span>Ajah</span><span class="marquee-dot">◆</span>
+      <!-- duplicate for seamless loop -->
+      <span>Lekki Phase 1</span><span class="marquee-dot">◆</span>
+      <span>Victoria Island</span><span class="marquee-dot">◆</span>
+      <span>Ikoyi</span><span class="marquee-dot">◆</span>
+      <span>Banana Island</span><span class="marquee-dot">◆</span>
+      <span>Eko Atlantic</span><span class="marquee-dot">◆</span>
+      <span>Maitama, Abuja</span><span class="marquee-dot">◆</span>
+      <span>Asokoro</span><span class="marquee-dot">◆</span>
+      <span>GRA Port Harcourt</span><span class="marquee-dot">◆</span>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+       ABOUT / STORY — SPLIT SECTION
+  ═══════════════════════════════════════ -->
+  <section class="sec-story">
+    <div class="sec-story__img-col">
+      <div class="sec-story__img-wrap">
+        <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=900&q=80" alt="LagosRealty office">
+        <div class="sec-story__img-badge">
+          <span class="sec-story__badge-num">2009</span>
+          <span class="sec-story__badge-txt">Est. in Lagos</span>
+        </div>
+      </div>
+      <div class="sec-story__img-float">
+        <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=500&q=80" alt="Team">
+      </div>
+    </div>
+
+    <div class="sec-story__content">
+      <span class="lux-label">Our Story</span>
+      <h2 class="lux-h2">Redefining Real Estate<br>in <em>Nigeria</em></h2>
+      <div class="lux-divider"></div>
+      <p class="sec-story__lead">
+        Founded in Lagos in 2009, LagosRealty has become the definitive name in Nigerian luxury property — trusted by
+        over 1,800 clients to navigate one of Africa's most dynamic real estate markets.
+      </p>
+      <p>
+        We don't just list properties. We curate experiences — matching each client with homes that reflect their
+        ambitions, lifestyle, and financial goals. Every listing is verified, every agent is elite.
+      </p>
+
+      <div class="sec-story__pillars">
+        <div class="story-pillar">
+          <div class="story-pillar__icon"><i class="fas fa-shield-alt"></i></div>
+          <div>
+            <strong>Verified Titles</strong>
+            <span>Every property legally cleared</span>
+          </div>
+        </div>
+        <div class="story-pillar">
+          <div class="story-pillar__icon"><i class="fas fa-globe-africa"></i></div>
+          <div>
+            <strong>Diaspora Friendly</strong>
+            <span>Buy remotely from anywhere</span>
+          </div>
+        </div>
+        <div class="story-pillar">
+          <div class="story-pillar__icon"><i class="fas fa-award"></i></div>
+          <div>
+            <strong>ESVARBON Licensed</strong>
+            <span>Fully regulated and accredited</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="about.html" class="lux-btn lux-btn--gold">
+        Our Full Story
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       LOCATIONS — HORIZONTAL SCROLL REEL
+  ═══════════════════════════════════════ -->
+  <section class="sec-locations">
+    <div class="sec-locations__header">
+      <div>
+        <span class="lux-label">Where We Operate</span>
+        <h2 class="lux-h2">Prime Locations<br>Across <em>Nigeria</em></h2>
+      </div>
+      <a href="properties.html" class="lux-link">View all locations <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <div class="loc-reel" id="locReel">
+      <a href="properties.html?q=Lekki" class="loc-card" aria-label="Explore properties in Lekki, Lagos">
+        <div class="loc-card__img">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80" alt="Contemporary home with a pool">
+          <div class="loc-card__overlay"></div>
+        </div>
+        <div class="loc-card__info">
+          <span class="loc-card__count">Coastal living</span>
+          <h3>Lekki, Lagos</h3>
+          <span class="loc-card__link">Explore <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a href="properties.html?q=Victoria%20Island" class="loc-card" aria-label="Explore properties in Victoria Island">
+        <div class="loc-card__img">
+          <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt="Modern city office tower">
+          <div class="loc-card__overlay"></div>
+        </div>
+        <div class="loc-card__info">
+          <span class="loc-card__count">Business &amp; leisure</span>
+          <h3>Victoria Island</h3>
+          <span class="loc-card__link">Explore <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a href="properties.html?q=Ikoyi" class="loc-card" aria-label="Explore properties in Ikoyi, Lagos">
+        <div class="loc-card__img">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Modern residential architecture">
+          <div class="loc-card__overlay"></div>
+        </div>
+        <div class="loc-card__info">
+          <span class="loc-card__count">A quieter address</span>
+          <h3>Ikoyi, Lagos</h3>
+          <span class="loc-card__link">Explore <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a href="properties.html?q=Abuja" class="loc-card" aria-label="Explore properties in Abuja">
+        <div class="loc-card__img">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Contemporary detached residence">
+          <div class="loc-card__overlay"></div>
+        </div>
+        <div class="loc-card__info">
+          <span class="loc-card__count">Capital residences</span>
+          <h3>Abuja, FCT</h3>
+          <span class="loc-card__link">Explore <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a href="properties.html?q=Port%20Harcourt" class="loc-card" aria-label="Explore properties in Port Harcourt">
+        <div class="loc-card__img">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Modern family residence">
+          <div class="loc-card__overlay"></div>
+        </div>
+        <div class="loc-card__info">
+          <span class="loc-card__count">Riverside living</span>
+          <h3>Port Harcourt</h3>
+          <span class="loc-card__link">Explore <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a href="properties.html?q=Banana%20Island" class="loc-card" aria-label="Explore properties on Banana Island">
+        <div class="loc-card__img">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="Banana Island">
+          <div class="loc-card__overlay"></div>
+        </div>
+        <div class="loc-card__info">
+          <span class="loc-card__count">Private island living</span>
+          <h3>Banana Island</h3>
+          <span class="loc-card__link">Explore <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </a>
+    </div>
+
+    <div class="loc-reel__nav">
+      <button class="loc-nav-btn" id="locPrev"><i class="fas fa-chevron-left"></i></button>
+      <button class="loc-nav-btn" id="locNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       HOW WE WORK — PROCESS
+  ═══════════════════════════════════════ -->
+  <section class="sec-process">
+    <div class="sec-process__bg">
+      <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1800&q=60" alt="Luxury home interior">
+      <div class="sec-process__overlay"></div>
+    </div>
+    <div class="sec-process__content">
+      <div class="sec-process__header">
+        <span class="lux-label lux-label--light">Simple. Transparent. Trusted.</span>
+        <h2 class="lux-h2 lux-h2--light">Your Property Journey<br>in <em>Four Steps</em></h2>
+      </div>
+      <div class="process-grid">
+        <div class="proc-step reveal-fade">
+          <div class="proc-step__num">01</div>
+          <h4>Discover</h4>
+          <p>Browse our verified listings filtered by location, budget, lifestyle, and investment goals.</p>
+        </div>
+        <div class="proc-step reveal-fade" style="animation-delay:.1s">
+          <div class="proc-step__num">02</div>
+          <h4>Inspect</h4>
+          <p>Schedule a physical or virtual tour. Our agents guide you through every detail on-site.</p>
+        </div>
+        <div class="proc-step reveal-fade" style="animation-delay:.2s">
+          <div class="proc-step__num">03</div>
+          <h4>Secure</h4>
+          <p>Our legal team handles title verification, documentation, and regulatory compliance end to end.</p>
+        </div>
+        <div class="proc-step reveal-fade" style="animation-delay:.3s">
+          <div class="proc-step__num">04</div>
+          <h4>Move In</h4>
+          <p>Receive your keys, documents, and ongoing support from our dedicated after-sale team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SERVICES — HORIZONTAL CARDS
+  ═══════════════════════════════════════ -->
+  <section class="sec-services">
+    <div class="sec-services__header">
+      <span class="lux-label">What We Do</span>
+      <h2 class="lux-h2">Full-Spectrum<br><em>Real Estate Services</em></h2>
+    </div>
+    <div class="services-scroll">
+      <div class="svc-card reveal-fade">
+        <div class="svc-card__num">01</div>
+        <div class="svc-card__icon"><i class="fas fa-home"></i></div>
+        <h3>Property Sales</h3>
+        <p>Residential and commercial sales with full legal support, negotiation, and after-sale management.</p>
+        <a href="properties.html" class="svc-card__link">Browse Listings <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="svc-card reveal-fade" style="animation-delay:.1s">
+        <div class="svc-card__num">02</div>
+        <div class="svc-card__icon"><i class="fas fa-key"></i></div>
+        <h3>Premium Rentals</h3>
+        <p>Curated short and long-term rental properties for professionals, families, and corporate clients.</p>
+        <a href="properties.html" class="svc-card__link">Find Rentals <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="svc-card reveal-fade" style="animation-delay:.2s">
+        <div class="svc-card__num">03</div>
+        <div class="svc-card__icon"><i class="fas fa-chart-line"></i></div>
+        <h3>Investment Advisory</h3>
+        <p>High-yield opportunities — land banking, off-plan properties, and portfolio diversification across Nigeria.
+        </p>
+        <a href="contact.html" class="svc-card__link">Get Advice <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="svc-card reveal-fade" style="animation-delay:.3s">
+        <div class="svc-card__num">04</div>
+        <div class="svc-card__icon"><i class="fas fa-file-contract"></i></div>
+        <h3>Legal & Documentation</h3>
+        <p>C of O, Governor's Consent, Deeds of Assignment, survey plans, and full title perfection services.</p>
+        <a href="contact.html" class="svc-card__link">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="svc-card reveal-fade" style="animation-delay:.4s">
+        <div class="svc-card__num">05</div>
+        <div class="svc-card__icon"><i class="fas fa-tools"></i></div>
+        <h3>Property Management</h3>
+        <p>End-to-end management — tenant sourcing, rent collection, maintenance, and financial reporting.</p>
+        <a href="contact.html" class="svc-card__link">Get Started <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="svc-card reveal-fade" style="animation-delay:.5s">
+        <div class="svc-card__num">06</div>
+        <div class="svc-card__icon"><i class="fas fa-globe-africa"></i></div>
+        <h3>Diaspora Services</h3>
+        <p>Remote acquisition packages for Nigerians abroad — virtual tours, digital documentation, trusted delivery.
+        </p>
+        <a href="contact.html" class="svc-card__link">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS — EDITORIAL PULL QUOTE
+  ═══════════════════════════════════════ -->
+  <section class="sec-testimonials">
+    <div class="sec-testimonials__bg">
+      <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1400&q=60" alt="">
+      <div class="sec-testimonials__overlay"></div>
+    </div>
+    <div class="sec-testimonials__content">
+      <span class="lux-label lux-label--light">Client Voices</span>
+      <div class="testi-slider" id="testiSlider">
+        <div class="testi-slide active">
+          <blockquote class="testi-quote">
+            "LagosRealty made the entire process of buying our Lekki home completely seamless. They handled every
+            document, every legal detail. I cannot recommend them enough."
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-author__avatar" style="background:#8B4513;">O</div>
+            <div>
+              <strong>Olumide Fashola</strong>
+              <span>Property Buyer — Lekki</span>
+            </div>
+            <div class="testi-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <blockquote class="testi-quote">
+            "I relocated from London to Lagos and was nervous about buying remotely. The team handled virtual tours,
+            verification, everything. I moved in with zero stress."
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-author__avatar" style="background:#1a5276;">N</div>
+            <div>
+              <strong>Ngozi Eze</strong>
+              <span>Diaspora Client — Ikoyi</span>
+            </div>
+            <div class="testi-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <blockquote class="testi-quote">
+            "Their investment advisory helped me build a portfolio of three properties within two years. The returns
+            have been exceptional. These people genuinely know the Nigerian market."
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-author__avatar" style="background:#0A4A2E;">K</div>
+            <div>
+              <strong>Kabiru Abdullahi</strong>
+              <span>Property Investor — Abuja</span>
+            </div>
+            <div class="testi-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-controls">
+        <button class="testi-dot active" data-idx="0"></button>
+        <button class="testi-dot" data-idx="1"></button>
+        <button class="testi-dot" data-idx="2"></button>
+        <button class="testi-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="testi-next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       AGENTS — HOVER-FLIP CARDS
+  ═══════════════════════════════════════ -->
+  <section class="sec-agents">
+    <div class="sec-agents__header">
+      <div>
+        <span class="lux-label">Our People</span>
+        <h2 class="lux-h2">Meet the <em>Experts</em></h2>
+      </div>
+      <p>ESVARBON-licensed professionals with deep market intelligence and proven transaction records.</p>
+    </div>
+    <div class="agents-grid">
+      <div class="agent-flip reveal-fade">
+        <div class="agent-flip__inner">
+          <div class="agent-flip__front">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Adebayo Johnson">
+            <div class="agent-flip__overlay"></div>
+            <div class="agent-flip__info">
+              <h4>Adebayo Johnson</h4>
+              <span>Senior Consultant</span>
+            </div>
+          </div>
+          <div class="agent-flip__back">
+            <div class="agent-flip__back-inner">
+              <div class="agent-flip__avatar">AJ</div>
+              <h4>Adebayo Johnson</h4>
+              <span class="agent-flip__role">CEO & Senior Consultant</span>
+              <p>20+ years in Lagos luxury residential market. 148 successful transactions.</p>
+              <div class="agent-flip__links">
+                <a href="tel:+2348022458511"><i class="fas fa-phone"></i></a>
+                <a href="mailto:enniewealth209@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/2349072820777"><i class="fab fa-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="agent-flip reveal-fade" style="animation-delay:.1s">
+        <div class="agent-flip__inner">
+          <div class="agent-flip__front">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80" alt="Chioma Okafor">
+            <div class="agent-flip__overlay"></div>
+            <div class="agent-flip__info">
+              <h4>Chioma Okafor</h4>
+              <span>Luxury Specialist</span>
+            </div>
+          </div>
+          <div class="agent-flip__back">
+            <div class="agent-flip__back-inner">
+              <div class="agent-flip__avatar">CO</div>
+              <h4>Chioma Okafor</h4>
+              <span class="agent-flip__role">Luxury Property Specialist</span>
+              <p>Ikoyi & VI expert with a track record in high-net-worth residential sales.</p>
+              <div class="agent-flip__links">
+                <a href="tel:+2348022458511"><i class="fas fa-phone"></i></a>
+                <a href="mailto:enniewealth209@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/2348022458511"><i class="fab fa-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="agent-flip reveal-fade" style="animation-delay:.2s">
+        <div class="agent-flip__inner">
+          <div class="agent-flip__front">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80" alt="Ibrahim Musa">
+            <div class="agent-flip__overlay"></div>
+            <div class="agent-flip__info">
+              <h4>Ibrahim Musa</h4>
+              <span>Commercial Expert</span>
+            </div>
+          </div>
+          <div class="agent-flip__back">
+            <div class="agent-flip__back-inner">
+              <div class="agent-flip__avatar">IM</div>
+              <h4>Ibrahim Musa</h4>
+              <span class="agent-flip__role">Head of Commercial Sales</span>
+              <p>Specialising in commercial real estate and investment portfolios across Abuja and Lagos.</p>
+              <div class="agent-flip__links">
+                <a href="tel:+2348022458511"><i class="fas fa-phone"></i></a>
+                <a href="mailto:enniewealth209@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/2349072820777"><i class="fab fa-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="agent-flip reveal-fade" style="animation-delay:.3s">
+        <div class="agent-flip__inner">
+          <div class="agent-flip__front">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80" alt="Funmilayo Adeleke">
+            <div class="agent-flip__overlay"></div>
+            <div class="agent-flip__info">
+              <h4>Funmilayo Adeleke</h4>
+              <span>Legal Director</span>
+            </div>
+          </div>
+          <div class="agent-flip__back">
+            <div class="agent-flip__back-inner">
+              <div class="agent-flip__avatar">FA</div>
+              <h4>Funmilayo Adeleke</h4>
+              <span class="agent-flip__role">Legal Director & Investment Lead</span>
+              <p>Barrister-at-Law. Ensures watertight documentation and investment security for every client.</p>
+              <div class="agent-flip__links">
+                <a href="tel:+2348022458511"><i class="fas fa-phone"></i></a>
+                <a href="mailto:enniewealth209@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/2348022458511"><i class="fab fa-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       CTA — FULL BLEED DARK
+  ═══════════════════════════════════════ -->
+  <section class="sec-cta">
+    <div class="sec-cta__img">
+      <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1800&q=70" alt="">
+      <div class="sec-cta__overlay"></div>
+    </div>
+    <div class="sec-cta__content">
+      <span class="lux-label lux-label--light">Take the First Step</span>
+      <h2 class="lux-h2 lux-h2--light">Your Dream Property<br>is <em>One Call Away</em></h2>
+      <p>Whether you're buying, investing, or relocating, our agents are ready to make it happen.</p>
+      <div class="sec-cta__actions">
+        <a href="properties.html" class="lux-btn lux-btn--gold lux-btn--lg">
+          <i class="fas fa-search"></i> Browse Properties
+        </a>
+        <a href="contact.html" class="lux-btn lux-btn--ghost lux-btn--lg">
+          <i class="fas fa-phone-alt"></i> Speak to an Agent
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="lux-footer">
+    <div class="lux-footer__top">
+      <div class="lux-footer__brand">
+        <a href="index.html" class="lux-logo lux-logo--footer">
+          <span class="lux-logo__mark">◆</span>
+          <span class="lux-logo__text">Lagos<strong>Realty</strong></span>
+        </a>
+        <p>Nigeria's foremost real estate company, connecting discerning buyers with exceptional properties since 2009.
+        </p>
+        <div class="lux-footer__social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/2348022458511" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="lux-footer__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Blog & Insights</a></li>
+        </ul>
+      </div>
+      <div class="lux-footer__col">
+        <h5>Property Types</h5>
+        <ul>
+          <li><a href="properties.html">Luxury Duplexes</a></li>
+          <li><a href="properties.html">Apartments & Flats</a></li>
+          <li><a href="properties.html">Penthouse & Villas</a></li>
+          <li><a href="properties.html">Commercial Spaces</a></li>
+          <li><a href="properties.html">Land & Plots</a></li>
+          <li><a href="properties.html">Off-Plan Projects</a></li>
+        </ul>
+      </div>
+      <div class="lux-footer__col">
+        <h5>Contact</h5>
+        <ul class="lux-footer__contact">
+          <li><i class="fas fa-map-marker-alt"></i><span>14 Admiralty Way, Lekki Phase 1, Lagos</span></li>
+          <li><i class="fas fa-phone-alt"></i><a href="tel:+2348022458511">+234 802 245 8511</a></li>
+          <li><i class="fas fa-envelope"></i><a href="mailto:enniewealth209@gmail.com">enniewealth209@gmail.com</a></li>
+          <li><i class="fas fa-clock"></i><span>Mon–Fri 8am–6pm · Sat 9am–4pm</span></li>
+        </ul>
+        <div class="lux-footer__newsletter">
+          <p>Request property alerts by email:</p>
+          <form class="lux-footer__form">
+            <input type="email" name="email" placeholder="your@email.com" aria-label="Email for property alerts" required>
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="lux-footer__bottom">
+      <span>&copy; 2026 LagosRealty · RC No. 1234567 · ESVARBON Licensed</span>
+      <div class="lux-footer__legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp float -->
+  <a class="wa-float" href="https://wa.me/2348022458511" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span>Chat with us</span>
+  </a>
+
+  <!-- Scroll top -->
+  <button class="scroll-top-lux" id="scrollTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+  <script src="js/luxury.js"></script>
+</body>
+
+</html>

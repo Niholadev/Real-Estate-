@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="5 Bedroom Duplex in Lekki Phase 1 - Premium residential property for sale.">
+  <title>5 Bedroom Duplex in Lekki Phase 1 | LagosRealty</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles/luxury.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/refined.css">
+</head>
+<body>
+
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Navbar -->
+  <header class="lux-nav" id="navbar">
+    <div class="lux-nav__inner">
+      <a href="index.html" class="lux-logo">
+        <span class="lux-logo__mark">◆</span>
+        <span class="lux-logo__text">Lagos<strong>Realty</strong></span>
+      </a>
+      <nav class="lux-nav__links" aria-label="Main navigation">
+        <a href="index.html" class="lux-nav__link">Home</a>
+        <a href="properties.html" class="lux-nav__link active">Properties</a>
+        <a href="about.html" class="lux-nav__link">About</a>
+        <a href="contact.html" class="lux-nav__link">Contact</a>
+      </nav>
+      <div class="lux-nav__right">
+        <a href="tel:+2348022458511" class="lux-nav__phone">
+          <i class="fas fa-phone-alt"></i>
+          <span>+234 802 245 8511</span>
+        </a>
+        <a href="contact.html" class="lux-btn lux-btn--sm">List Property</a>
+        <button class="lux-hamburger" id="navToggle" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="lux-drawer" id="navMobile">
+      <div class="lux-drawer__inner">
+        <a href="index.html">Home</a>
+        <a href="properties.html" class="active">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <div class="lux-drawer__cta">
+          <a href="tel:+2348022458511" class="lux-btn lux-btn--outline">Call Us</a>
+          <a href="contact.html" class="lux-btn">List Property</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="property-detail-crumb-band">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">›</span>
+        <a href="properties.html">Properties</a>
+        <span class="sep">›</span>
+        <span class="current">Property Details</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Property Detail -->
+  <section class="section property-detail-section">
+    <div class="container">
+      <div class="property-detail-grid">
+
+        <!-- Main Content -->
+        <div>
+          <!-- Gallery -->
+          <div class="property-gallery">
+            <div class="gallery-main">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=85" alt="Property Image" id="galleryMain">
+              <div class="gallery-nav">
+                <button class="gallery-arrow" id="galleryPrev" aria-label="Previous property image"><i class="fas fa-chevron-left"></i></button>
+                <button class="gallery-arrow" id="galleryNext" aria-label="Next property image"><i class="fas fa-chevron-right"></i></button>
+              </div>
+            </div>
+            <div class="gallery-thumbs">
+              <div class="gallery-thumb active">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000&q=85" alt="Exterior of the Lekki residence">
+              </div>
+              <div class="gallery-thumb">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=85" alt="Garden and exterior of the residence">
+              </div>
+              <div class="gallery-thumb">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1000&q=85" alt="Interior living space">
+              </div>
+              <div class="gallery-thumb">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000&q=85" alt="Contemporary home exterior">
+              </div>
+            </div>
+          </div>
+
+          <!-- Title & Meta -->
+          <div class="property-detail-title">
+            <h1 id="detailTitle">5 Bedroom Duplex in Lekki Phase 1</h1>
+            <div class="property-detail-meta">
+              <div class="detail-meta-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span id="detailLocation">Lekki Phase 1, Lagos State</span>
+              </div>
+              <div class="detail-meta-item" data-detail-extra>
+                <i class="fas fa-clock"></i>
+                <span>Posted 3 days ago</span>
+              </div>
+              <div class="detail-meta-item" data-detail-extra>
+                <i class="fas fa-eye"></i>
+                <span>248 Views</span>
+              </div>
+              <div class="detail-meta-item">
+                <span class="badge badge-sale" id="detailTypeBadge">For Sale</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Price Bar -->
+          <div class="property-detail-price-bar">
+            <div class="detail-price">
+              <div class="label" id="detailPriceLabel">Sale Price</div>
+              <div class="amount" id="detailPrice">₦85,000,000</div>
+            </div>
+            <div class="detail-actions">
+              <button class="btn btn-primary"><i class="fas fa-phone-alt"></i> Call Agent</button>
+              <button class="btn btn-outline-dark"><i class="far fa-heart"></i> Save</button>
+              <button class="btn btn-outline-dark"><i class="fas fa-share-alt"></i> Share</button>
+            </div>
+          </div>
+
+          <!-- Tabs -->
+          <div class="property-info-tabs">
+            <div class="tabs-nav">
+              <button class="tab-btn active" data-tab="overview">Overview</button>
+              <button class="tab-btn" data-tab="features">Features</button>
+              <button class="tab-btn" data-tab="location">Location</button>
+            </div>
+
+            <!-- Overview Tab -->
+            <div class="tab-content active" id="overview">
+              <h3 style="margin-bottom:16px;">Description</h3>
+              <p id="detailDescription" style="margin-bottom:16px; line-height:1.75;">
+                Discover luxury living in this stunning 5-bedroom duplex located in the heart of Lekki Phase 1. This property exemplifies modern Nigerian architecture with spacious interiors, premium finishes, and a thoughtful design that caters to both relaxation and entertainment.
+              </p>
+              <p id="detailDescriptionAdditional" style="margin-bottom:24px; line-height:1.75;">
+                Situated in one of Lagos's most desirable neighborhoods, this home is a stone's throw from leading schools, shopping centers, restaurants, and the beach. The property features 24-hour power, water, and estate security. Title: Governor's Consent.
+              </p>
+
+              <h3 style="margin-bottom:16px;">Key Details</h3>
+              <div class="property-features-grid">
+                <div class="prop-feature-item">
+                  <i class="fas fa-bed"></i>
+                  Bedrooms
+                  <span id="detailBedrooms">5</span>
+                </div>
+                <div class="prop-feature-item">
+                  <i class="fas fa-bath"></i>
+                  Bathrooms
+                  <span id="detailBathrooms">4</span>
+                </div>
+                <div class="prop-feature-item">
+                  <i class="fas fa-ruler-combined"></i>
+                  Area
+                  <span id="detailArea">450m²</span>
+                </div>
+                <div class="prop-feature-item">
+                  <i class="fas fa-home"></i>
+                  Property Type
+                  <span id="detailCategory">Duplex</span>
+                </div>
+                <div class="prop-feature-item" data-detail-extra>
+                  <i class="fas fa-calendar-alt"></i>
+                  Year Built
+                  <span>2023</span>
+                </div>
+                <div class="prop-feature-item" data-detail-extra>
+                  <i class="fas fa-file-contract"></i>
+                  Title
+                  <span>C of O</span>
+                </div>
+                <div class="prop-feature-item" data-detail-extra>
+                  <i class="fas fa-car"></i>
+                  Parking
+                  <span>3 Spaces</span>
+                </div>
+                <div class="prop-feature-item" data-detail-extra>
+                  <i class="fas fa-shield-alt"></i>
+                  Furnishing
+                  <span>Fully Furnished</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Features Tab -->
+            <div class="tab-content" id="features">
+              <h3 style="margin-bottom:16px;">Interior Features</h3>
+              <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:10px; margin-bottom:28px;">
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Fully fitted kitchen with island</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>All rooms en-suite</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Walk-in closets in master bedroom</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Premium imported tiles</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Chandeliers & pendant lighting</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>High ceilings (3.5m)</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Built-in wardrobes</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Study / Home office</span>
+                </div>
+              </div>
+
+              <h3 style="margin-bottom:16px;">Exterior & Amenities</h3>
+              <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:10px;">
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>24-hour power supply</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Borehole & water treatment</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Security estate with gate</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Spacious compound & garden</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Interlocked driveway</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>CCTV cameras installed</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Automated gate</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; padding:8px; font-size:0.875rem;">
+                  <i class="fas fa-check" style="color:var(--primary);"></i>
+                  <span>Estate leisure facilities</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Location Tab -->
+            <div class="tab-content" id="location">
+              <h3 style="margin-bottom:16px;">Address</h3>
+              <p style="margin-bottom:24px; color:var(--text-mid);">
+                <i class="fas fa-map-marker-alt" style="color:var(--accent); margin-right:8px;"></i>
+                Plot 14, Block C, Lekki Phase 1, Lagos State, Nigeria
+              </p>
+
+              <h3 style="margin-bottom:16px;">Nearby Landmarks</h3>
+              <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:12px; margin-bottom:28px;">
+                <div style="padding:12px; background:var(--off-white); border-radius:var(--radius-sm);">
+                  <div style="font-size:0.875rem; font-weight:600; color:var(--text-dark); margin-bottom:4px;">Admiralty Mall</div>
+                  <div style="font-size:0.8rem; color:var(--text-light);">5 mins drive</div>
+                </div>
+                <div style="padding:12px; background:var(--off-white); border-radius:var(--radius-sm);">
+                  <div style="font-size:0.875rem; font-weight:600; color:var(--text-dark); margin-bottom:4px;">Elegushi Beach</div>
+                  <div style="font-size:0.8rem; color:var(--text-light);">10 mins drive</div>
+                </div>
+                <div style="padding:12px; background:var(--off-white); border-radius:var(--radius-sm);">
+                  <div style="font-size:0.875rem; font-weight:600; color:var(--text-dark); margin-bottom:4px;">British Int'l School</div>
+                  <div style="font-size:0.8rem; color:var(--text-light);">7 mins drive</div>
+                </div>
+                <div style="padding:12px; background:var(--off-white); border-radius:var(--radius-sm);">
+                  <div style="font-size:0.875rem; font-weight:600; color:var(--text-dark); margin-bottom:4px;">Lekki-Ikoyi Link Bridge</div>
+                  <div style="font-size:0.8rem; color:var(--text-light);">12 mins drive</div>
+                </div>
+              </div>
+
+              <p style="margin:-8px 0 16px; color:var(--text-mid);">
+                The map marks the approximate center of Lekki Phase 1. Contact the agent to confirm the property's exact position before visiting.
+              </p>
+              <div class="map-container" style="height:360px;">
+                <iframe
+                  title="OpenStreetMap showing the approximate property area in Lekki Phase 1"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=3.4510%2C6.4316%2C3.4610%2C6.4417&layer=mapnik&marker=6.436664%2C3.4560367"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen>
+                </iframe>
+              </div>
+              <a class="contact-map-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Plot%2014%2C%20Block%20C%2C%20Lekki%20Phase%201%2C%20Lagos%20State%2C%20Nigeria" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-diamond-turn-right" aria-hidden="true"></i>
+                Open the listed property address in Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="property-sidebar">
+          <!-- Contact Agent -->
+          <div class="sidebar-card">
+            <div class="sidebar-agent">
+              <div class="sidebar-agent-img">A</div>
+              <h4 id="detailAgent">Adebayo Johnson</h4>
+              <div class="role">Senior Property Consultant</div>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>5.0 (42 reviews)</span>
+              </div>
+            </div>
+            <form class="contact-form" id="inquiryForm">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" name="fullName" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" name="phone" placeholder="+234 800 000 0000" required>
+              </div>
+              <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-group">
+                <label>Message</label>
+                <textarea name="message" placeholder="I'm interested in this property…" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-green">Send Inquiry</button>
+            </form>
+          </div>
+
+          <!-- Similar Properties -->
+          <div class="sidebar-card">
+            <h3 style="font-size:1.1rem; margin-bottom:20px; font-family:var(--font-heading);">Similar Properties</h3>
+            <div style="display:flex; flex-direction:column; gap:16px;">
+              <a href="property-detail.html?id=3" style="display:flex; gap:12px; padding-bottom:16px; border-bottom:1px solid var(--light-gray);">
+                <div style="width:80px; height:70px; border-radius:var(--radius-sm); overflow:hidden; flex-shrink:0; background:var(--light-gray);">
+                  <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=200" alt="" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div>
+                  <div style="font-size:0.85rem; font-weight:600; color:var(--text-dark); margin-bottom:4px; line-height:1.3;">4 Bedroom in VI</div>
+                  <div style="font-size:0.75rem; color:var(--text-light); margin-bottom:6px;">Victoria Island</div>
+                  <div style="font-size:0.9rem; font-weight:700; color:var(--primary);">₦120M</div>
+                </div>
+              </a>
+              <a href="property-detail.html?id=5" style="display:flex; gap:12px; padding-bottom:16px; border-bottom:1px solid var(--light-gray);">
+                <div style="width:80px; height:70px; border-radius:var(--radius-sm); overflow:hidden; flex-shrink:0; background:var(--light-gray);">
+                  <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=200" alt="" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div>
+                  <div style="font-size:0.85rem; font-weight:600; color:var(--text-dark); margin-bottom:4px; line-height:1.3;">6 Bedroom Mansion</div>
+                  <div style="font-size:0.75rem; color:var(--text-light); margin-bottom:6px;">Parkview Estate</div>
+                  <div style="font-size:0.9rem; font-weight:700; color:var(--primary);">₦350M</div>
+                </div>
+              </a>
+              <a href="property-detail.html?id=7" style="display:flex; gap:12px;">
+                <div style="width:80px; height:70px; border-radius:var(--radius-sm); overflow:hidden; flex-shrink:0; background:var(--light-gray);">
+                  <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=200" alt="" style="width:100%; height:100%; object-fit:cover;">
+                </div>
+                <div>
+                  <div style="font-size:0.85rem; font-weight:600; color:var(--text-dark); margin-bottom:4px; line-height:1.3;">5 Bedroom in Ikeja</div>
+                  <div style="font-size:0.75rem; color:var(--text-light); margin-bottom:6px;">Ikeja GRA</div>
+                  <div style="font-size:0.9rem; font-weight:700; color:var(--primary);">₦95M</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="lux-logo" style="margin-bottom:20px; display:inline-flex;">
+              <span class="lux-logo__mark">◆</span>
+              <span class="lux-logo__text">Lagos<strong>Realty</strong></span>
+            </a>
+            <p>Nigeria's foremost real estate company.</p>
+            <div class="footer-social">
+              <a href="#" class="footer-social-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="footer-social-btn"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="footer-social-btn"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="footer-social-btn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Property Types</h4>
+            <ul class="footer-links">
+              <li><a href="properties.html">Duplexes</a></li>
+              <li><a href="properties.html">Apartments</a></li>
+              <li><a href="properties.html">Commercial</a></li>
+              <li><a href="properties.html">Land</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <div class="footer-contact-items">
+              <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><a href="tel:+2348022458511">+234 802 245 8511</a></div>
+              <div class="footer-contact-item"><i class="fas fa-envelope"></i><a href="mailto:enniewealth209@gmail.com">enniewealth209@gmail.com</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-inner">
+          <p>&copy; 2026 <span>LagosRealty</span>. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/2348022458511" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  <button class="scroll-top" id="scrollTop"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="js/main.js"></script>
+  <script src="js/properties.js"></script>
+</body>
+</html>
